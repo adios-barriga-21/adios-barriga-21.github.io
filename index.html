@@ -7,8 +7,30 @@
 <meta name="description" content="Plan de 21 días para desinflamar, perder grasa abdominal y recuperar tu cintura. En casa, en 20 minutos al día y sin dietas extremas. Acceso inmediato.">
 <meta property="og:title" content="Adiós Barriga en 21 Días">
 <meta property="og:description" content="Desinflama, quema grasa abdominal y recupera tu cintura — en casa y sin dietas extremas.">
-<meta property="og:image" content="capa.png">
+<meta property="og:image" content="https://adios-barriga-21.github.io/capa.png">
+<meta property="og:url" content="https://adios-barriga-21.github.io/">
 <link rel="icon" href="capa.png">
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1726308045783954');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Adios Barriga en 21 Dias',value:7,currency:'USD'});
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a[href*="pay.hotmart.com"]');
+  if(!a)return;
+  fbq('track','InitiateCheckout',{content_name:'Adios Barriga en 21 Dias',value:7,currency:'USD'});
+  // repassa UTMs do anúncio para o checkout da Hotmart
+  var q=location.search.slice(1);
+  if(q && a.href.indexOf('?')<0){a.href=a.href+'?'+q;}
+});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1726308045783954&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
 <style>
 :root{--rosa:#e0457b;--vino:#7a1f45;--oro:#f2b33d;--menta:#2fa08a;--tinta:#2a2230;--gris:#6b6470;--suave:#fdf2f6;--linea:#efdbe4}
 *{box-sizing:border-box}
