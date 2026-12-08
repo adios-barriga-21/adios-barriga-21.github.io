@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adiós Barriga en 21 Días · Plan paso a paso para un abdomen más plano</title>
+<meta name="description" content="Plan de 21 días para desinflamar, perder grasa abdominal y recuperar tu cintura. En casa, en 20 minutos al día y sin dietas extremas. Acceso inmediato.">
+<meta property="og:title" content="Adiós Barriga en 21 Días">
+<meta property="og:description" content="Desinflama, quema grasa abdominal y recupera tu cintura — en casa y sin dietas extremas.">
+<meta property="og:image" content="capa.png">
+<link rel="icon" href="capa.png">
+<style>
+:root{--rosa:#e0457b;--vino:#7a1f45;--oro:#f2b33d;--menta:#2fa08a;--tinta:#2a2230;--gris:#6b6470;--suave:#fdf2f6;--linea:#efdbe4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif;color:var(--tinta);line-height:1.6;font-size:17px;background:#fff}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;color:var(--vino);margin:0 0 14px}
+h2{font-size:clamp(26px,4.5vw,38px);text-align:center}
+p{margin:0 0 14px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.angosto{max-width:720px;margin:0 auto}
+section{padding:64px 0}
+.kicker{text-align:center;color:var(--rosa);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:13px;margin-bottom:8px}
+.centro{text-align:center}
+.btn{display:inline-block;background:linear-gradient(180deg,#2fb597,#24907a);color:#fff;text-decoration:none;font-weight:800;font-size:19px;
+  padding:18px 34px;border-radius:14px;box-shadow:0 10px 22px rgba(36,144,122,.35);transition:transform .15s;text-align:center;line-height:1.25}
+.btn:hover{transform:translateY(-2px)}
+.btn small{display:block;font-weight:600;font-size:13px;opacity:.92}
+.seguro{font-size:13px;color:var(--gris);margin-top:10px}
+
+/* barra superior */
+.top{background:var(--vino);color:#fff;text-align:center;font-size:14px;padding:9px 12px;font-weight:600}
+.top b{color:var(--oro)}
+
+/* hero */
+.hero{background:radial-gradient(circle at 80% 20%,#fff 0%,#fde3ec 50%,#f8c1d4 100%);padding:48px 0 60px}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(32px,5.4vw,52px)}
+.hero h1 span{color:var(--rosa)}
+.hero .lead{font-size:clamp(17px,2.2vw,20px);color:#4a3d50}
+.hero ul{list-style:none;padding:0;margin:18px 0 26px}
+.hero li{padding-left:30px;position:relative;margin-bottom:8px;font-weight:600}
+.hero li:before{content:"✓";position:absolute;left:0;top:0;background:var(--menta);color:#fff;border-radius:50%;width:21px;height:21px;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:3px}
+.hero img{width:100%;max-width:460px;display:block;margin:0 auto;border-radius:18px;box-shadow:0 20px 40px rgba(122,31,69,.25)}
+
+/* dolor */
+.dolor{background:#fff}
+.dolor .lista{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.dolor .lista div{background:var(--suave);border-radius:14px;padding:16px 18px;border-left:4px solid var(--rosa)}
+
+/* causas */
+.causas{background:linear-gradient(180deg,#fff,#fdf2f6)}
+.cuatro{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.card{background:#fff;border-radius:16px;padding:22px 18px;box-shadow:0 8px 22px rgba(122,31,69,.09);border:1px solid var(--linea)}
+.card .ico{font-size:32px;margin-bottom:6px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{font-size:15px;color:#4a3d50;margin:0}
+
+/* metodo */
+.metodo{background:var(--vino);color:#fff}
+.metodo h2,.metodo h3{color:#fff}
+.metodo .kicker{color:var(--oro)}
+.fases{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.fase{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:24px}
+.fase .n{display:inline-block;background:var(--oro);color:var(--vino);font-weight:800;border-radius:8px;padding:3px 10px;font-size:13px;margin-bottom:10px}
+.fase h3{font-size:24px}
+.fase p{opacity:.9;font-size:15.5px;margin:0}
+
+/* contenido */
+.incluye{display:grid;grid-template-columns:1fr 1fr;gap:14px 28px;margin-top:30px}
+.inc{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--linea)}
+.inc .e{font-size:26px;flex:none;width:44px;height:44px;border-radius:12px;background:var(--suave);display:flex;align-items:center;justify-content:center}
+.inc b{display:block;color:var(--vino)}
+.inc span{font-size:15px;color:var(--gris)}
+
+/* para ti */
+.paraTi{background:var(--suave)}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.box{background:#fff;border-radius:18px;padding:24px}
+.box h3{font-size:21px}
+.box ul{margin:0;padding-left:20px}
+.box li{margin-bottom:8px}
+.box.no h3{color:#a5281b}
+
+/* oferta */
+.oferta{background:radial-gradient(circle at 50% 0%,#fde3ec,#fff 70%)}
+.precio{max-width:560px;margin:26px auto 0;background:#fff;border:3px solid var(--rosa);border-radius:24px;padding:32px 26px;text-align:center;box-shadow:0 20px 44px rgba(224,69,123,.18)}
+.precio img{width:200px;border-radius:12px;margin-bottom:12px}
+.precio .resumen{text-align:left;margin:10px auto 18px;max-width:380px;padding:0;list-style:none;font-size:15.5px}
+.precio .resumen li{padding:5px 0 5px 26px;position:relative;border-bottom:1px dashed var(--linea)}
+.precio .resumen li:before{content:"✓";position:absolute;left:0;color:var(--menta);font-weight:800}
+.valor{font-size:15px;color:var(--gris)}
+.monto{font-family:Georgia,serif;font-size:70px;font-weight:700;color:var(--vino);line-height:1;margin:6px 0 2px}
+.monto sup{font-size:30px;vertical-align:top;position:relative;top:10px}
+.monto small{font-size:22px}
+.pago{font-size:14px;color:var(--gris);margin-bottom:20px}
+
+/* garantia */
+.garantia{display:flex;gap:26px;align-items:center;max-width:780px;margin:0 auto;background:#fff;border:1px solid var(--linea);border-radius:22px;padding:28px}
+.sello{flex:none;width:130px;height:130px;border-radius:50%;background:var(--oro);color:var(--vino);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:800;box-shadow:0 10px 20px rgba(242,179,61,.4)}
+.sello b{font-family:Georgia,serif;font-size:46px;line-height:1}
+.sello span{font-size:12px;letter-spacing:1px;text-transform:uppercase}
+
+/* faq */
+details{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:700;color:var(--vino);list-style:none;position:relative;padding-right:28px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:-2px;font-size:22px;color:var(--rosa)}
+details[open] summary:after{content:"–"}
+details p{margin:12px 0 0;color:#4a3d50}
+
+/* final */
+.final{background:linear-gradient(160deg,#7a1f45,#b8336a 60%,#e0457b);color:#fff;text-align:center}
+.final h2{color:#fff}
+.final p{font-size:19px;opacity:.95}
+footer{background:#2a1520;color:#cdb9c3;font-size:13px;padding:30px 0 90px;text-align:center}
+footer p{max-width:800px;margin:0 auto 10px}
+
+/* barra fija móvil */
+.fija{display:none;position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px 14px;z-index:9;align-items:center;gap:12px}
+.fija .p{font-weight:800;color:var(--vino);font-size:20px;white-space:nowrap}
+.fija .p small{display:block;font-size:11px;color:var(--gris);font-weight:600}
+.fija .btn{flex:1;font-size:16px;padding:13px 10px}
+
+@media (max-width:860px){
+  .hero .grid{grid-template-columns:1fr}
+  .hero .img{order:-1}
+  .hero img{max-width:330px}
+  .cuatro{grid-template-columns:1fr 1fr}
+  .fases,.incluye,.dos,.dolor .lista{grid-template-columns:1fr}
+  .garantia{flex-direction:column;text-align:center}
+  section{padding:48px 0}
+  .fija{display:flex}
+  .hero .cta{text-align:center}
+}
+@media (max-width:460px){ .cuatro{grid-template-columns:1fr} .btn{width:100%} }
+</style>
+</head>
+<body>
+
+<div class="top">🔥 Ebook digital · <b>Acceso inmediato</b> después del pago · Precio especial de lanzamiento</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <h1>Dile <span>adiós a la barriga</span> en 21 días, desde casa</h1>
+      <p class="lead">El plan paso a paso para <b>desinflamar, quemar grasa abdominal y recuperar tu cintura</b>, en 20 minutos al día y sin dietas extremas.</p>
+      <ul>
+        <li>Rutinas en casa de 15 a 25 minutos, sin gimnasio</li>
+        <li>Menú de 7 días, lista de compras y 12 recetas fáciles</li>
+        <li>Plan día por día: sabrás exactamente qué hacer</li>
+      </ul>
+      <div class="cta">
+        <a class="btn" href="https://pay.hotmart.com/C108859472G">QUIERO EMPEZAR HOY<small>Acceso inmediato por solo US$ 7</small></a>
+        <div class="seguro">🔒 Pago 100% seguro · Garantía de 7 días</div>
+      </div>
+    </div>
+    <div class="img"><img src="capa.png" alt="Ebook Adiós Barriga en 21 Días" width="600" height="600"></div>
+  </div>
+</header>
+
+<!-- DOLOR -->
+<section class="dolor">
+  <div class="wrap angosto">
+    <div class="kicker">¿Te suena familiar?</div>
+    <h2>Lo intentaste todo… y la barriga sigue ahí</h2>
+    <div class="lista">
+      <div>Te levantas con el abdomen plano y en la noche <b>pareces embarazada</b>.</div>
+      <div>Hiciste <b>cientos de abdominales</b> y no viste la diferencia.</div>
+      <div>Empezaste dietas que <b>no pudiste sostener</b> más de una semana.</div>
+      <div>Escondes la barriga en las fotos y <b>evitas la ropa ajustada</b>.</div>
+      <div>Comes "saludable" pero <b>sigues inflamada</b> casi todos los días.</div>
+      <div>No tienes tiempo ni ganas de <b>ir al gimnasio</b>.</div>
+    </div>
+    <p class="centro" style="margin-top:26px;font-size:19px">No es falta de fuerza de voluntad. <b>Nadie te explicó qué causa realmente tu barriga.</b></p>
+  </div>
+</section>
+
+<!-- CAUSAS -->
+<section class="causas">
+  <div class="wrap">
+    <div class="kicker">La verdad que nadie te contó</div>
+    <h2>Tu barriga no es solo grasa</h2>
+    <p class="centro angosto">Casi siempre es una mezcla de <b>4 causas</b>. Si atacas solo una (como con las abdominales), no ves resultados. Este plan trabaja las cuatro.</p>
+    <div class="cuatro">
+      <div class="card"><div class="ico">🎈</div><h3>Hinchazón</h3><p>Gases, retención de líquidos y digestión lenta. Es lo primero que mejora.</p></div>
+      <div class="card"><div class="ico">🔥</div><h3>Grasa abdominal</h3><p>Se reduce con comida real, proteína y movimiento diario, no con dietas de hambre.</p></div>
+      <div class="card"><div class="ico">😩</div><h3>Estrés y sueño</h3><p>El cortisol alto y dormir poco hacen que tu cuerpo guarde grasa en la cintura.</p></div>
+      <div class="card"><div class="ico">💪</div><h3>Abdomen débil</h3><p>Tu "faja natural" está dormida. Con la respiración correcta, la activas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- METODO -->
+<section class="metodo">
+  <div class="wrap">
+    <div class="kicker">Te presento el Método DES</div>
+    <h2>3 semanas, 3 fases, un abdomen más plano</h2>
+    <div class="fases">
+      <div class="fase"><span class="n">SEMANA 1</span><h3>Desinflamar</h3><p>Reduces los gases, la retención y la pesadez. Activas tu abdomen profundo. Es la semana en la que muchas mujeres notan la primera diferencia en la ropa.</p></div>
+      <div class="fase"><span class="n">SEMANA 2</span><h3>Encender</h3><p>Activas tu metabolismo con el Método del Plato y entrenamientos cortos. Más energía, menos antojos y la cintura empieza a bajar.</p></div>
+      <div class="fase"><span class="n">SEMANA 3</span><h3>Sostener</h3><p>Subes la intensidad, afirmas el abdomen y dejas hábitos que siguen funcionando después del día 21.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- INCLUYE -->
+<section>
+  <div class="wrap">
+    <div class="kicker">Todo lo que recibes</div>
+    <h2>Dentro del ebook encontrarás</h2>
+    <div class="incluye">
+      <div class="inc"><div class="e">🔍</div><div><b>Test de tu tipo de barriga</b><span>Inflamada, de estrés, hormonal, posparto o sedentaria: sabrás dónde enfocarte.</span></div></div>
+      <div class="inc"><div class="e">🌿</div><div><b>Protocolo para desinflamar</b><span>Las 10 reglas de la semana 1, infusiones digestivas y rituales de 5 minutos.</span></div></div>
+      <div class="inc"><div class="e">🍽️</div><div><b>El Método del Plato</b><span>Come sin contar calorías, sin pesar comida y sin pasar hambre.</span></div></div>
+      <div class="inc"><div class="e">🛒</div><div><b>Menú de 7 días + lista de compras</b><span>Y una guía para preparar la comida de toda la semana en 60 minutos.</span></div></div>
+      <div class="inc"><div class="e">🥑</div><div><b>12 recetas fáciles</b><span>Ingredientes de supermercado, pocos pasos y sabor de verdad.</span></div></div>
+      <div class="inc"><div class="e">🏠</div><div><b>Rutinas en casa de 15 a 25 min</b><span>12 ejercicios explicados paso a paso, cada uno con versión fácil.</span></div></div>
+      <div class="inc"><div class="e">📅</div><div><b>Plan de 21 días, día por día</b><span>Entrenamiento, meta de pasos y una sola misión de hábito al día.</span></div></div>
+      <div class="inc"><div class="e">🤱</div><div><b>Guía para mamás y mujeres 40+</b><span>Posparto, diástasis abdominal y menopausia, con adaptaciones seguras.</span></div></div>
+      <div class="inc"><div class="e">😴</div><div><b>Sueño, estrés y hormonas</b><span>El factor oculto que casi todos los programas olvidan.</span></div></div>
+      <div class="inc"><div class="e">📝</div><div><b>Registros para imprimir</b><span>Medidas, checklist diario y diario de hinchazón para ver tu progreso.</span></div></div>
+    </div>
+    <p class="centro" style="margin-top:34px"><a class="btn" href="https://pay.hotmart.com/C108859472G">SÍ, QUIERO MI PLAN DE 21 DÍAS<small>US$ 7 · Acceso inmediato</small></a></p>
+  </div>
+</section>
+
+<!-- PARA TI -->
+<section class="paraTi">
+  <div class="wrap">
+    <h2>¿Este plan es para ti?</h2>
+    <div class="dos">
+      <div class="box"><h3>✅ Es para ti si…</h3><ul>
+        <li>Quieres un abdomen más plano sin ir al gimnasio</li>
+        <li>Te cansaste de dietas extremas y tés "milagrosos"</li>
+        <li>Tienes poco tiempo y necesitas algo simple</li>
+        <li>Eres mamá o tienes más de 40 y sientes que tu cuerpo cambió</li>
+        <li>Quieres saber exactamente qué hacer cada día</li>
+      </ul></div>
+      <div class="box no"><h3>❌ No es para ti si…</h3><ul>
+        <li>Buscas una pastilla mágica sin cambiar nada</li>
+        <li>Quieres bajar 10 kilos en una semana</li>
+        <li>No estás dispuesta a dedicarte 20 minutos al día</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <div class="kicker">Oferta de lanzamiento</div>
+    <h2>Empieza hoy por menos que un café</h2>
+    <div class="precio">
+      <img src="capa.png" alt="Ebook Adiós Barriga en 21 Días">
+      <ul class="resumen">
+        <li>Ebook completo Adiós Barriga en 21 Días</li>
+        <li>Test de tu tipo de barriga</li>
+        <li>Menú de 7 días + lista de compras</li>
+        <li>12 recetas fáciles</li>
+        <li>Rutinas en casa con versión fácil</li>
+        <li>Plan de 21 días día por día</li>
+        <li>Registros imprimibles</li>
+      </ul>
+      <div class="valor">Todo esto por un pago único de</div>
+      <div class="monto"><sup>US$</sup>7<small>,00</small></div>
+      <div class="pago">Sin mensualidades · Tuyo para siempre</div>
+      <a class="btn" href="https://pay.hotmart.com/C108859472G">QUIERO ACCESO INMEDIATO<small>Recíbelo en tu correo en minutos</small></a>
+      <div class="seguro">🔒 Pago seguro procesado por Hotmart · Tarjeta, PayPal y más</div>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="garantia">
+      <div class="sello"><b>7</b><span>días de<br>garantía</span></div>
+      <div>
+        <h3>Riesgo cero para ti</h3>
+        <p>Tienes <b>7 días de garantía incondicional</b>. Si por cualquier motivo sientes que la guía no es para ti, solicitas el reembolso directamente en Hotmart y te devolvemos el 100% de tu dinero. Sin preguntas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--suave)">
+  <div class="wrap angosto">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Cómo recibo el ebook?</summary><p>Inmediatamente después de confirmar el pago, recibes en tu correo el acceso para descargar el PDF. Puedes leerlo en tu celular, tableta o computadora, o imprimirlo.</p></details>
+    <details><summary>¿Necesito ir al gimnasio o comprar equipo?</summary><p>No. Todo se hace en casa, con tu propio cuerpo y el espacio de una esterilla.</p></details>
+    <details><summary>¿Tengo que dejar el pan, el arroz o la tortilla?</summary><p>No. Con el Método del Plato aprendes a incluirlos en la porción correcta. Nada de prohibiciones.</p></details>
+    <details><summary>¿Sirve si tuve hijos o tengo más de 40 años?</summary><p>Sí. La guía incluye un capítulo especial para posparto, diástasis abdominal, perimenopausia y menopausia, con adaptaciones de los ejercicios.</p></details>
+    <details><summary>¿Cuánto tiempo necesito al día?</summary><p>Entre 15 y 25 minutos de entrenamiento 3 o 4 días por semana, más caminar. Hay una versión de 10 minutos para los días ocupados.</p></details>
+    <details><summary>¿Cuánto voy a perder?</summary><p>Depende de tu punto de partida y de tu constancia. Lo habitual es notar menos hinchazón en la primera semana y ver cambios en la cintura a lo largo del plan. No prometemos números mágicos: prometemos un método claro y realista.</p></details>
+    <details><summary>¿Es un pago único?</summary><p>Sí. Pagas US$ 7 una sola vez y el ebook es tuyo para siempre. Sin suscripciones.</p></details>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="wrap angosto">
+    <h2>Dentro de 21 días vas a agradecerte haber empezado hoy</h2>
+    <p>Dentro de 3 semanas llegarás igual. La pregunta es si llegarás con la misma barriga o con un abdomen más plano, más energía y un plan que por fin funciona.</p>
+    <p style="margin-top:26px"><a class="btn" href="https://pay.hotmart.com/C108859472G">EMPEZAR MI PLAN AHORA<small>US$ 7 · Garantía de 7 días</small></a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b>Adiós Barriga en 21 Días</b> · Producto digital (ebook en PDF)</p>
+    <p>Aviso: este producto es educativo y no sustituye la consulta con un médico, nutricionista u otro profesional de salud. Los resultados varían de una persona a otra y dependen de la constancia y de las características individuales. Si estás embarazada, en posparto reciente o tienes alguna condición médica, consulta a tu médico antes de empezar.</p>
+    <p>Este sitio no forma parte de Facebook ni de Meta Platforms, Inc. y no está respaldado por Facebook de ninguna manera.</p>
+  </div>
+</footer>
+
+<div class="fija">
+  <div class="p">US$ 7<small>Pago único</small></div>
+  <a class="btn" href="https://pay.hotmart.com/C108859472G">QUIERO EMPEZAR HOY</a>
+</div>
+
+</body>
+</html>
